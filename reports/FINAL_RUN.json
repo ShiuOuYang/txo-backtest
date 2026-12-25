@@ -1,0 +1,28 @@
+{
+ "utc": "2026-12-25T15:07:00+00:00",
+ "code": "0b0e3cdca4377e45",
+ "params": [
+  {
+   "kind": "monthly",
+   "iv_pct": 0.2,
+   "stop": 0.5,
+   "take": 1.0,
+   "fee": 25.0,
+   "slip_ticks": 2.0,
+   "slip_pct": 0.01,
+   "fill": "open",
+   "window": 252
+  },
+  {
+   "kind": "weekly",
+   "iv_pct": 0.2,
+   "stop": 0.5,
+   "take": 1.0,
+   "fee": 25.0,
+   "slip_ticks": 2.0,
+   "slip_pct": 0.01,
+   "fill": "open",
+   "window": 252
+  }
+ ]
+}
